@@ -1,0 +1,43 @@
+# Security policy
+
+*This app keeps a private journal. If you find a way to break that, please tell us.*
+
+## What to report
+
+Tell us about anything that could expose a user's journal, a key, or money. For example:
+
+- a way to read, change, or delete someone else's journal entries, drafts, or Memory
+- a leaked secret: an API key, the Telegram bot token, a backup password, or a database copy
+- a way to spend money on someone else's account, or to mint a Coaching Credits key
+- a way to make the coach send journal text somewhere it should not go
+- a way to take over an account, or to impersonate the app or its website
+
+## How to report
+
+Write to **security@nequals29k.com**.
+
+Please say what you found, the steps to reproduce it, and how severe you think it is. If you can, say
+whether the problem is still secret or already public. We keep your report confidential and will not
+name you without your agreement.
+
+## What not to do
+
+While you are testing, please:
+
+- do not test against other people's data, accounts, or devices
+- do not run denial-of-service attacks or otherwise disrupt the service
+- do not read, change, or delete data that is not yours
+- do not share the problem publicly before we have had a chance to fix it
+
+## What we promise
+
+We answer within 3 days and tell you when we expect a fix. We will tell you when the fix is released.
+
+## No bounty
+
+We do not run a bug bounty and we cannot pay for reports. We are grateful for them all the same.
+
+## Safe harbour
+
+If you report in good faith, follow the rules above, and do not go further than you must to show the
+problem, we will not take legal action against you.
